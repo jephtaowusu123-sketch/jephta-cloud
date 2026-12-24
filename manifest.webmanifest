@@ -1,0 +1,17 @@
+{
+  "name": "JEPHTA CLOUD — your document library",
+  "short_name": "JEPHTA CLOUD",
+  "description": "A private, simple home for your documents.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f7f4",
+  "theme_color": "#f6f7f4",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
